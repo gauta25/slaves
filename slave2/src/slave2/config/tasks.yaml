@@ -1,0 +1,8 @@
+research_business_flow:
+  description: >
+    Conduct a thorough research about {topic}
+    Make sure you find any interesting and relevant information given
+    the current year is {current_year}.
+  expected_output: >
+    A detailed plan of action for the business flow and user experience.
+  agent: business_research
